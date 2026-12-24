@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Village</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="bar">
+    <h1>Agent Village</h1>
+    <p id="summary" class="summary" aria-live="polite">Waking the village…</p>
+  </header>
+  <main class="layout">
+    <div id="scene-wrap" class="scene-wrap">
+      <canvas id="scene" role="img" aria-label="Isometric pixel village: one house per project, one villager per Claude Code session"></canvas>
+      <div class="controls">
+        <span class="hint">drag to move · scroll to zoom</span>
+        <button id="sky" type="button">Sky: auto</button>
+        <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+        <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+        <button id="zoom-fit" type="button">Fit</button>
+      </div>
+    </div>
+    <aside class="side">
+      <section id="details" class="details" hidden></section>
+      <h2>Villagers</h2>
+      <ul id="roster" class="roster"></ul>
+      <p class="legend">
+        <span class="dot" data-state="waiting"></span>needs you
+        <span class="dot" data-state="asking"></span>asked something
+        <span class="dot" data-state="working"></span>working
+        <span class="dot" data-state="idle"></span>idle
+      </p>
+    </aside>
+  </main>
+  <script src="/village.js"></script>
+</body>
+</html>
